@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>visible</title>
+  <link href="style.css" rel="stylesheet" type="text/css" />
+</head>
+
+<body>
+  <h1> if yo go off this tab i will close</h1>
+  <script>document.addEventListener('visibilitychange',function(){
+  document.title = document.visibilityState;
+
+});
+if (document.visibilitystate = 'hidden') {
+  window.close();
+}
+  </script>
+</body>
+
+</html>
